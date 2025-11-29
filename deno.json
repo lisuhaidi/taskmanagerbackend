@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --env-file --watch --allow-net --allow-env --allow-read src/index.js",
+    "start": "deno run --env-file --allow-net --allow-env --allow-read src/index.js"
+  },
+  "imports": {
+    "bcryptjs": "npm:bcryptjs@^3.0.3",
+    "dotenv": "npm:dotenv@^17.2.3",
+    "hono": "npm:hono@^4.10.7",
+    "pg": "npm:pg@^8.16.3"
+  }
+}

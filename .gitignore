@@ -1,0 +1,28 @@
+# --- RAHASIA (JANGAN PERNAH DI-UPLOAD) ---
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# --- Peninggalan Node.js (Supaya folder berat ini tidak ikut) ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- Deno Specific ---
+# File coverage (jika nanti Tuanku testing)
+cov_profile/
+lcov.info
+
+# --- Sistem Operasi & Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# --- Optional ---
+# deno.lock biasanya BOLEH di-upload untuk menjaga versi package tetap sama.
+# Tapi kalau Tuanku ingin selalu update otomatis, bisa uncomment baris di bawah:
+# deno.lock
